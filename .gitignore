@@ -1,0 +1,12 @@
+# Folder tạm khi đang tải video
+source-video/_tam-tai-ve/
+
+# File dở dang của yt-dlp
+*.part
+*.ytdl
+*.temp
+
+# File hệ điều hành
+Thumbs.db
+desktop.ini
+.DS_Store
