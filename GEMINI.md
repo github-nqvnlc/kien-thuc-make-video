@@ -47,3 +47,24 @@ File đặt theo `<ten>`, **không** có số thứ tự. Vd. folder `03_toonflo
 - Video: `yt-dlp` (cài qua winget) với ffmpeg của máy, `-f "bv*+ba/b" --merge-output-format mp4 --write-info-json`.
   Tải vào folder tạm, xem nội dung, rồi đổi tên folder thành `NN_<ten>`.
 - Bài đăng ảnh Facebook: yt-dlp không lấy được; mở bằng trình duyệt tích hợp, đi qua trình xem ảnh để lấy ảnh cỡ gốc.
+
+## Đồng bộ GitHub
+
+Kho này là một repo git. Remote `origin` là https://github.com/github-nqvnlc/kien-thuc-make-video (private, nhánh `main`).
+
+**Mỗi lần người dùng gửi link:** tải → xem → đổi tên folder `NN_<ten>` → viết `ghi-chu.md` → **commit và push ngay**, không cần hỏi lại.
+```
+git add source-video/NN_<ten>
+git commit -m "Thêm NN_<ten>: <tiêu đề ngắn của video>"
+git push
+```
+- Mỗi link một commit. Chỉ `git add` folder vừa tạo (không dùng `git add -A`, để không đẩy nhầm file khác đang làm dở).
+- Sửa quy ước (`CLAUDE.md`, `gemini.md`) hoặc sửa ghi chú cũ: commit riêng với message nói rõ đã sửa gì, rồi push.
+- Commit message viết tiếng Việt, không thêm dòng ghi công (attribution, `Co-authored-by`).
+- Trước khi commit: không file nào được vượt 100 MB (GitHub từ chối). Nếu có, báo người dùng; không tự cài Git LFS, không tự cắt hay nén video.
+- Push bị từ chối vì remote có commit mới: `git pull --rebase` rồi push lại. Lỗi khác: báo người dùng. Không `--force`, không đổi remote.
+- Push qua HTTPS bằng đăng nhập của `gh` (đã cấu hình riêng trong `.git/config` của repo này).
+- Khi cả repo gần 1 GB (giới hạn GitHub khuyến nghị), báo người dùng để chọn cách lưu khác.
+
+## Quy tắc cho từng agent
+`CLAUDE.md` (Claude Code) và `GEMINI.md` (Gemini CLI, Google Antigravity) có **nội dung giống hệt nhau**: sửa một file thì chép y hệt sang file kia, rồi commit cả hai. Antigravity tự nạp `GEMINI.md` ở thư mục gốc workspace và luôn áp dụng (không cần frontmatter), nên phải mở đúng folder `kien-thuc-make-video` làm workspace.
