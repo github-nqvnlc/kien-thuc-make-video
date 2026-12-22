@@ -13,7 +13,7 @@ Mỗi video (hoặc mỗi bài đăng ảnh) tải về nằm trong **một fold
   - Nếu vượt `99`: đổi cả kho sang 3 chữ số (`001_`…) để vẫn sắp xếp đúng.
 - **`<ten>`** ngắn gọn, nói đúng nội dung chính của video: tên công cụ/repo hoặc chủ đề.
   - Chữ thường, tiếng Việt **không dấu**, nối bằng gạch ngang (`-`), 2–5 từ, tối đa ~40 ký tự.
-  - Không đưa ID, ngày tháng, tên nền tảng hay số view vào tên (những thứ đó nằm trong `ghi-chu.md`).
+  - Không đưa ID, ngày tháng, tên nền tảng hay số view vào tên (những thứ đó nằm trong `README.md`).
   - Trùng `<ten>` với folder đã có → thêm hậu tố `-2`, `-3`.
 - Ví dụ: `01_5-prompt-viet-kich-ban-video`, `03_toonflow-lam-phim-ai`, `13_explainer-video-100-phong-cach`.
 - Khi ghi chú nhắc tới folder khác, ghi đủ tên có số (vd. `../02_repo-forma-ai-ve-3d`).
@@ -26,9 +26,9 @@ File đặt theo `<ten>`, **không** có số thứ tự. Vd. folder `03_toonflo
 | `<ten>.mp4` | Video, chất lượng cao nhất tải được (giữ nguyên codec gốc) |
 | `<ten>.info.json` | Metadata do yt-dlp xuất ra |
 | `anh-01.jpg`, `anh-02.jpg`… | Thay cho video nếu nguồn là bài đăng ảnh; đánh số theo thứ tự trong bài |
-| `ghi-chu.md` | Ghi chú theo mẫu bên dưới |
+| `README.md` | Ghi chú theo mẫu bên dưới (GitHub tự hiện khi mở folder) |
 
-### Mẫu `ghi-chu.md`
+### Mẫu `README.md`
 ```markdown
 # <Tiêu đề ngắn của video>
 
@@ -52,7 +52,7 @@ File đặt theo `<ten>`, **không** có số thứ tự. Vd. folder `03_toonflo
 
 Kho này là một repo git. Remote `origin` là https://github.com/github-nqvnlc/kien-thuc-make-video (private, nhánh `main`).
 
-**Mỗi lần người dùng gửi link:** tải → xem → đổi tên folder `NN_<ten>` → viết `ghi-chu.md` → **commit và push ngay**, không cần hỏi lại.
+**Mỗi lần người dùng gửi link:** tải → xem → đổi tên folder `NN_<ten>` → viết `README.md` → **commit và push ngay**, không cần hỏi lại.
 ```
 git add source-video/NN_<ten>
 git commit -m "Thêm NN_<ten>: <tiêu đề ngắn của video>"
