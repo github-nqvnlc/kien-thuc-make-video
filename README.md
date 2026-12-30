@@ -58,7 +58,7 @@ Vài điểm khởi đầu khi cần mẫu để dựng; chi tiết ở mục "P
 |---|---|
 | Nền tối, một màu nhấn, thẻ UI bo góc | [03](source-video/03_toonflow-lam-phim-ai), [13](source-video/13_explainer-video-100-phong-cach), [17](source-video/17_san-video-vuot-chuan-bang-claude) |
 | Terminal, chữ máy | [02](source-video/02_repo-forma-ai-ve-3d) |
-| Giấy kẻ ô, thẻ sáng màu | [09](source-video/09_5-skill-lam-video-roblox), [15](source-video/15_5-agent-dung-video-ma-nguon-mo) |
+| Nền kẻ ô, thẻ sáng màu | [09](source-video/09_5-skill-lam-video-roblox), [15](source-video/15_5-agent-dung-video-ma-nguon-mo) |
 | Chữ rất to, cắt nhanh, trộn cảnh quay thật | [14](source-video/14_explainer-video-kieu-kenh-trieu-view) |
 | Danh sách đánh số, mỗi mục chung một khung | [01](source-video/01_5-prompt-viet-kich-ban-video), [10](source-video/10_4-repo-video-claude-code), [15](source-video/15_5-agent-dung-video-ma-nguon-mo) |
 | So sánh trước/sau hoặc hai phương án | [12](source-video/12_seek2mp4-render-html-ra-mp4), [16](source-video/16_vieneu-tts-doc-tieng-viet-cam-xuc) |
@@ -87,5 +87,5 @@ Quy ước đặt tên, mẫu ghi chú và cách tải nằm trong [`CLAUDE.md`]
 ## Lưu ý khi dùng
 
 - Ghi chú phản ánh điều bài gốc nói tại ngày tải. Số sao, giá, giấy phép và tính năng có thể đã đổi; kiểm tra lại trang chính thức trước khi dùng.
-- Phần lớn công cụ chưa được cài thử. Ghi chú nào có giới hạn riêng đều ghi rõ trong mục "Lưu ý".
+- Phần lớn công cụ chưa được cài thử. Một số ghi chú có thêm mục "Lưu ý" về giới hạn, chi phí hoặc giấy phép; không có mục này không có nghĩa là công cụ không có hạn chế.
 - Video và ảnh thuộc về tác giả gốc, lưu ở đây để tham khảo cá nhân. Link nguồn và tên kênh có trong từng ghi chú; không đăng lại khi chưa được phép.
