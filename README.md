@@ -41,6 +41,7 @@ Mỗi bài là một folder trong [`source-video/`](source-video). Bấm vào t�
 |---|---|
 | [06_6-repo-dich-phu-de-video](source-video/06_6-repo-dich-phu-de-video) | 6 repo tự dịch và gắn phụ đề tiếng Việt (bộ ảnh) |
 | [16_vieneu-tts-doc-tieng-viet-cam-xuc](source-video/16_vieneu-tts-doc-tieng-viet-cam-xuc) | VieNeu-TTS-Rust, giọng đọc tiếng Việt chạy trên máy |
+| [20_vieneu-tts-rust-tang-toc-gpu](source-video/20_vieneu-tts-rust-tang-toc-gpu) | VieNeu-TTS-Rust v0.2.8: chọn model, tốc độ, bật GPU |
 
 ### Công cụ khác
 
@@ -61,7 +62,7 @@ Vài điểm khởi đầu khi cần mẫu để dựng; chi tiết ở mục "P
 | Nền kẻ ô, thẻ sáng màu | [09](source-video/09_5-skill-lam-video-roblox), [15](source-video/15_5-agent-dung-video-ma-nguon-mo) |
 | Chữ rất to, cắt nhanh, trộn cảnh quay thật | [14](source-video/14_explainer-video-kieu-kenh-trieu-view) |
 | Danh sách đánh số, mỗi mục chung một khung | [01](source-video/01_5-prompt-viet-kich-ban-video), [10](source-video/10_4-repo-video-claude-code), [15](source-video/15_5-agent-dung-video-ma-nguon-mo) |
-| So sánh trước/sau hoặc hai phương án | [12](source-video/12_seek2mp4-render-html-ra-mp4), [16](source-video/16_vieneu-tts-doc-tieng-viet-cam-xuc) |
+| So sánh trước/sau hoặc hai phương án | [12](source-video/12_seek2mp4-render-html-ra-mp4), [16](source-video/16_vieneu-tts-doc-tieng-viet-cam-xuc), [20](source-video/20_vieneu-tts-rust-tang-toc-gpu) |
 | Màu mang ý nghĩa (lỗi, cách sửa, cảm xúc) | [11](source-video/11_deslop-please-soi-code-ai), [16](source-video/16_vieneu-tts-doc-tieng-viet-cam-xuc) |
 | Bộ ảnh hướng dẫn từng bước | [04](source-video/04_claude-youtube-khong-lo-mat), [19](source-video/19_google-sheet-thanh-bot-zalo-ai) |
 | Bộ ảnh danh sách công cụ | [06](source-video/06_6-repo-dich-phu-de-video), [18](source-video/18_100-repo-github-mien-phi) |
