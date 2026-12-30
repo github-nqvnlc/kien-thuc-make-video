@@ -48,17 +48,24 @@ File đặt theo `<ten>`, **không** có số thứ tự. Vd. folder `03_toonflo
   Tải vào folder tạm, xem nội dung, rồi đổi tên folder thành `NN_<ten>`.
 - Bài đăng ảnh Facebook: yt-dlp không lấy được; mở bằng trình duyệt tích hợp, đi qua trình xem ảnh để lấy ảnh cỡ gốc.
 
+## Mục lục ở `README.md` gốc
+
+`README.md` ở thư mục gốc là trang giới thiệu repo kèm mục lục. Mỗi lần lưu bài mới, cập nhật mục lục **trong cùng commit** với folder đó:
+- **"Tìm theo chủ đề":** thêm đúng một dòng vào bảng hợp nhất, theo thứ tự số: `| [NN_<ten>](source-video/NN_<ten>) | <mô tả ngắn một dòng> |`. Bộ ảnh thì ghi thêm "(bộ ảnh)". Chỉ tạo nhóm mới khi không nhóm nào hợp.
+- **"Tìm theo phong cách hình ảnh":** thêm link `[NN](source-video/NN_<ten>)` vào dòng hợp với ghi chú, chỉ khi bài đáng làm mẫu; không bắt buộc.
+- Đổi tên hoặc xoá folder: sửa hoặc bỏ mọi link tới folder đó trong mục lục.
+
 ## Đồng bộ GitHub
 
 Kho này là một repo git. Remote `origin` là https://github.com/github-nqvnlc/kien-thuc-make-video (private, nhánh `main`).
 
-**Mỗi lần người dùng gửi link:** tải → xem → đổi tên folder `NN_<ten>` → viết `README.md` → **commit và push ngay**, không cần hỏi lại.
+**Mỗi lần người dùng gửi link:** tải → xem → đổi tên folder `NN_<ten>` → viết `README.md` → thêm vào mục lục ở `README.md` gốc → **commit và push ngay**, không cần hỏi lại.
 ```
-git add source-video/NN_<ten>
+git add source-video/NN_<ten> README.md
 git commit -m "Thêm NN_<ten>: <tiêu đề ngắn của video>"
 git push
 ```
-- Mỗi link một commit. Chỉ `git add` folder vừa tạo (không dùng `git add -A`, để không đẩy nhầm file khác đang làm dở).
+- Mỗi link một commit. Chỉ `git add` folder vừa tạo và `README.md` gốc (không dùng `git add -A`, để không đẩy nhầm file khác đang làm dở).
 - Sửa quy ước (`CLAUDE.md`, `gemini.md`) hoặc sửa ghi chú cũ: commit riêng với message nói rõ đã sửa gì, rồi push.
 - Commit message viết tiếng Việt, không thêm dòng ghi công (attribution, `Co-authored-by`).
 - Trước khi commit: không file nào được vượt 100 MB (GitHub từ chối). Nếu có, báo người dùng; không tự cài Git LFS, không tự cắt hay nén video.
