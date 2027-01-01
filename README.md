@@ -14,6 +14,7 @@ Mỗi bài là một folder trong [`source-video/`](source-video). Bấm vào t�
 | [04_claude-youtube-khong-lo-mat](source-video/04_claude-youtube-khong-lo-mat) | 20 bước làm kênh YouTube không lộ mặt bằng Claude (bộ ảnh) |
 | [09_5-skill-lam-video-roblox](source-video/09_5-skill-lam-video-roblox) | 5 skill Claude và một master prompt làm video kể chuyện Roblox |
 | [17_san-video-vuot-chuan-bang-claude](source-video/17_san-video-vuot-chuan-bang-claude) | Tìm ý tưởng từ video vượt 5–10 lần trung vị của kênh |
+| [21_cameramark-len-canh-quay-3d](source-video/21_cameramark-len-canh-quay-3d) | CameraMark, lên kế hoạch góc máy, đèn và diễn viên bằng 3D trên web |
 
 ### Dựng video bằng AI và code
 
