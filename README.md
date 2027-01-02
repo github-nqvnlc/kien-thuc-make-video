@@ -15,6 +15,7 @@ Mỗi bài là một folder trong [`source-video/`](source-video). Bấm vào t�
 | [09_5-skill-lam-video-roblox](source-video/09_5-skill-lam-video-roblox) | 5 skill Claude và một master prompt làm video kể chuyện Roblox |
 | [17_san-video-vuot-chuan-bang-claude](source-video/17_san-video-vuot-chuan-bang-claude) | Tìm ý tưởng từ video vượt 5–10 lần trung vị của kênh |
 | [21_cameramark-len-canh-quay-3d](source-video/21_cameramark-len-canh-quay-3d) | CameraMark, lên kế hoạch góc máy, đèn và diễn viên bằng 3D trên web |
+| [23_10-cong-cu-claude-lam-mang-xa-hoi](source-video/23_10-cong-cu-claude-lam-mang-xa-hoi) | 10 công cụ để Claude nghiên cứu, viết, dựng và đăng bài mạng xã hội |
 
 ### Dựng video bằng AI và code
 
@@ -63,7 +64,7 @@ Vài điểm khởi đầu khi cần mẫu để dựng; chi tiết ở mục "P
 | Terminal, chữ máy | [02](source-video/02_repo-forma-ai-ve-3d) |
 | Nền kẻ ô, thẻ sáng màu | [09](source-video/09_5-skill-lam-video-roblox), [15](source-video/15_5-agent-dung-video-ma-nguon-mo) |
 | Chữ rất to, cắt nhanh, trộn cảnh quay thật | [14](source-video/14_explainer-video-kieu-kenh-trieu-view) |
-| Danh sách đánh số, mỗi mục chung một khung | [01](source-video/01_5-prompt-viet-kich-ban-video), [10](source-video/10_4-repo-video-claude-code), [15](source-video/15_5-agent-dung-video-ma-nguon-mo) |
+| Danh sách đánh số, mỗi mục chung một khung | [01](source-video/01_5-prompt-viet-kich-ban-video), [10](source-video/10_4-repo-video-claude-code), [15](source-video/15_5-agent-dung-video-ma-nguon-mo), [23](source-video/23_10-cong-cu-claude-lam-mang-xa-hoi) |
 | So sánh trước/sau hoặc hai phương án | [12](source-video/12_seek2mp4-render-html-ra-mp4), [16](source-video/16_vieneu-tts-doc-tieng-viet-cam-xuc), [20](source-video/20_vieneu-tts-rust-tang-toc-gpu), [22](source-video/22_quan-transcribe-chep-loi-tieng-viet) |
 | Màu mang ý nghĩa (lỗi, cách sửa, cảm xúc) | [11](source-video/11_deslop-please-soi-code-ai), [16](source-video/16_vieneu-tts-doc-tieng-viet-cam-xuc), [22](source-video/22_quan-transcribe-chep-loi-tieng-viet) |
 | Bộ ảnh hướng dẫn từng bước | [04](source-video/04_claude-youtube-khong-lo-mat), [19](source-video/19_google-sheet-thanh-bot-zalo-ai) |
